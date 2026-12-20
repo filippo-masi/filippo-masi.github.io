@@ -103,10 +103,6 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Teaching</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./software.html"> 
-<span class="menu-text">Software</span></a>
-  </li>  
-  <li class="nav-item">
     <a class="nav-link" href="./contact.html"> 
 <span class="menu-text">Contact</span></a>
   </li>  
@@ -152,11 +148,11 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <section id="research" class="level1 academic-main">
 <h1>Research</h1>
-<p>My research lies at the intersection of computational mechanics, constitutive modelling, and scientific machine learning. I develop physics-constrained data-driven methods for complex materials, together with analytical, numerical, and experimental approaches for understanding structural response under extreme dynamic loading.</p>
+<p>My research lies at the intersection of computational mechanics, constitutive modelling and scientific machine learning. I develop physics-constrained, data-driven methods for complex materials, alongside analytical, numerical and experimental approaches to understand how structures respond to extreme dynamic loading.</p>
 <section id="thermodynamics-constrained-constitutive-modelling" class="level2">
 <h2 data-anchor-id="thermodynamics-constrained-constitutive-modelling">Thermodynamics-constrained constitutive modelling</h2>
-<p>I develop machine-learning methods for discovering constitutive equations directly from mechanical observations while enforcing the governing physical principles by construction. The objective is to obtain models that are thermodynamically admissible, interpretable, and reliable under loading paths that were not represented during training.</p>
-<p>This research includes Thermodynamics-based Artificial Neural Networks (TANN), the autonomous discovery of internal variables and evolution equations, Neural Integration for Constitutive Equations (NICE), and the identification of inelastic constitutive models from stress–strain data under hard thermodynamic constraints. These approaches combine learned representations of free energy, material state, and constitutive evolution while enforcing objectivity, stability, and non-negative dissipation.</p>
+<p>I develop machine-learning methods for the discovery and identification of constitutive equations directly from mechanical observations, with the governing physical principles built in by construction. The goal is models that are thermodynamically admissible and reliable under loading paths absent from the training data.</p>
+<p>This work includes Thermodynamics-based Artificial Neural Networks (TANN), the autonomous identification of internal variables and evolution equations, Neural Integration for Constitutive Equations (NICE), and the identification of inelastic constitutive models from stress–strain data under hard thermodynamic constraints. These approaches combine learned representations of free energy, material state and constitutive evolution, while enforcing objectivity, stability and non-negative dissipation.</p>
 <figure class="research-figure figure">
 <img src="images/research/constitutive_learning_w_transport.svg" alt="Framework for learning inelastic constitutive models from stress-strain data under hard thermodynamic constraints" class="figure-img">
 <figcaption>
@@ -166,8 +162,8 @@ Learning inelastic constitutive behaviour from stress–strain observations unde
 </section>
 <section id="data-driven-multiscale-mechanics" class="level2">
 <h2 data-anchor-id="data-driven-multiscale-mechanics">Data-driven multiscale mechanics</h2>
-<p>I study heterogeneous materials whose macroscopic behaviour emerges from nonlinear and irreversible mechanisms evolving at finer spatial scales. My research combines micromechanical simulations, computational homogenisation, reduced-order modelling, and thermodynamics-aware machine learning to connect microscopic mechanisms with effective constitutive behaviour.</p>
-<p>Learned internal variables provide compact representations of high-dimensional microstructural states, while constitutive surrogates retain the essential effects of path dependence, dissipation, and material heterogeneity. These models are designed for integration into large-scale finite-element simulations while preserving access to relevant microscopic information.</p>
+<p>I study heterogeneous materials whose macroscopic behaviour emerges from nonlinear, irreversible mechanisms at finer spatial scales. I combine micromechanical simulation, computational homogenisation, reduced-order modelling and thermodynamics-constrained machine learning to link microscopic mechanisms to effective constitutive behaviour.</p>
+<p>Learned internal variables give compact representations of high-dimensional microstructural states, and constitutive surrogates retain the essential effects of path dependence, dissipation and heterogeneity. The resulting models are designed to run inside large-scale finite-element simulations while keeping access to relevant microscopic information.</p>
 <figure class="research-figure figure">
 <img src="images/research/multiscale.svg" alt="Data-driven multiscale simulation of heterogeneous inelastic materials" class="figure-img">
 <figcaption>

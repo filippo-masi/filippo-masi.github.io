@@ -29,10 +29,10 @@ toc: false
 
 ## Master and bachelor
 
-### Univ. Grenoble Alpes (UGA)
+### Université Grenoble Alpes (UGA)
 
 - *Machine learning for Physics* (2026-.) · Master (MSIAM/ENSIMAG) · Coordinator and lecturer · [Material](https://github.com/aimechanics/machine-learning-for-physics)
-- *Machine learning for Mechanics* (2026-.) · Master (MGCER) · Course coordinator and lecturer
+- *Machine learning for Mechanics* (2026-.) · Master (MGCER) · Coordinator and lecturer · [Material](https://github.com/aimechanics/machine-learning-for-mechanics)
 - *Introduction to﻿﻿﻿‌ numerical methods* (2025) · Bachelor (L3M/L3MAA) · Lecturer
 
 ### École Centrale de Nantes (ECN)

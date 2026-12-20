@@ -10,9 +10,8 @@ toc: false
 
 ::: {.academic-main}
 
-**Inria Centre at Université Grenoble Alpes**  
-TRIPOP project-team  
-Jean Kuntzmann Laboratory (LJK)  
+Inria Centre at Université Grenoble Alpes
+Laboratoire Jean Kuntzmann (LJK)  
 Grenoble, France
 
 **Email:** [filippo.masi@inria.fr](mailto:filippo.masi@inria.fr)

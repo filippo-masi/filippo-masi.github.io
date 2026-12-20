@@ -37,8 +37,6 @@ website:
         href: talks.qmd
       - text: "Teaching"
         href: teaching.qmd
-      - text: "Software"
-        href: software.qmd
       - text: "Contact"
         href: contact.qmd
 
